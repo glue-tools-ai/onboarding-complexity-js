@@ -1,0 +1,16 @@
+test/
+coverage/
+.nyc_output/
+.vscode/
+.idea/
+.git/
+.gitignore
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+.env
+.env.local
+node_modules/
+.github/
